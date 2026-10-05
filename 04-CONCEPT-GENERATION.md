@@ -54,4 +54,4 @@ Level 1: Sub-Functions
 • Ensure Safety: Implement mechanical guards, interlock switches on hoppers/doors, and overload circuit protection.
 
 
-4.2.Function Tree
+### 4.2.Function Tree
