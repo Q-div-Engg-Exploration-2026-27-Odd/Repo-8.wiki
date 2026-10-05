@@ -52,3 +52,6 @@ Level 1: Sub-Functions
 5. Control & Safety Operations
 • Regulate Operation: Manage power state, cycle speed, and emergency stops via an operator control panel or PLC.
 • Ensure Safety: Implement mechanical guards, interlock switches on hoppers/doors, and overload circuit protection.
+
+
+4.2.Function Tree
