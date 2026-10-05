@@ -1,5 +1,3 @@
-# Gathering Pertinent Information
-
 🍎 Project: Automatic Fruit Cutting Machine
 Problem:
 Manual fruit cutting takes time, requires continuous human effort, and may result in uneven cutting.
