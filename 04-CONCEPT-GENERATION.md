@@ -70,41 +70,41 @@ Level 1: Sub-Functions
 
 
 
-### 4.4. Sub-Systems functions 
+### 4.4. Sub-Systems functions
+ 
 1.Main Sub-Functions
+
 2.Feed the fruit
+
 3.Position and orient the fruit
+
 4.Hold the fruit securely
+
 5.Apply cutting force
+
 6.Slice / dice / segment the fruit
+
 7.Transmit power to the cutting mechanism
+
 8.Control cutting speed
+
 9.Collect the cut pieces
+
 10.Separate peel, seeds, or waste
+
 11.Ensure operator safety
+
 12.Prevent fruit damage and jamming
+
 13.Allow easy cleaning and maintenance
 
 
 
 
 
-### 4.5.Morphological chart 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-1 | Microcontrollers | aurdino nano | respberry pi |   | Microcontrollers
--- | -- | -- | -- | -- | --
-2 | Position fruit | Gravity feed chute | Rotating platform | 3 | Position fruit
-3 | Cut fruit | Circular blade | Guillotine blade | 4 | Cut fruit
-4 | sensor | IR sensor | Ultrasonic sensor | 5 | sensor
-5 | Power the cutter | DC gear motor | Johnson motor | 6 | Power the cutter
-6 | Collect the cut pieces | Collection container | Tray | Basket | Removable box
-7 | Control cutting operation | Push button | slide button | rotary encoder | regulator switch
 
-<!--EndFragment-->
-</body>
-</html>
+### 4.5.Morphological chart 
+
 
 
 
