@@ -22,3 +22,28 @@ Sub-System	Option A (Mechanical Rotary)	Option B (Linear/Reciprocating)	Option C
 3. Actuation Power	Electric AC Motor + Pulleys	Pneumatic Cylinder Actuator	High-torque DC Servo Motors
 4. Cutting Profile	Rotating Interchangeable Discs	Interlocking Grid Blade Net	3D Crosscut Blade Assembly
 Phase
+
+
+
+Level 1: Sub-Functions
+1. Material Feeding & Handling
+• Receive Raw Material: Accept bulk fruit via a hopper, conveyor belt, or manual chute.
+• Transport/Feed Fruit: Guide or push fruit continuously toward the cutting chamber using gravity, augers, or feed rollers.
+• Align/Orient (Optional): Position asymmetric fruits uniformly for specialized cuts.
+
+2. Cutting & Processing
+• Slicing: Turn rotating or reciprocating blades to cut whole fruit into flat sections.
+• Dicing/Cubes (3D Cutting): Combine slicing knives, circular slitters (round knife sets), and crosscut knife assemblies to form cubic pieces.
+• Shredding/Julienne: Pass fruit through fine grid or comb-like blade arrays to create strips.
+
+3. Power & Drive Transmission
+• Generate Power: Convert electrical energy into mechanical rotation via an AC/DC motor (e.g., 1 HP or higher).
+• Transfer Motion: Transmit torque and adjust rotational speeds using gears, belts, pulleys, or direct drives.
+
+4. Discharge & Collection
+• Eject Cut Pieces: Force processed fruit out of the cutting chamber via centrifugal force or gravity drop.
+• Collect Output: Guide cut portions into external containers, bins, or downstream conveyor lines.
+
+5. Control & Safety Operations
+• Regulate Operation: Manage power state, cycle speed, and emergency stops via an operator control panel or PLC.
+• Ensure Safety: Implement mechanical guards, interlock switches on hoppers/doors, and overload circuit protection.
