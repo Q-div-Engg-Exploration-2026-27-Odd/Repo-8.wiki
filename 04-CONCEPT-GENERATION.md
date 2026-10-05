@@ -71,6 +71,19 @@ Level 1: Sub-Functions
 
 
 ### 4.4. Sub-Systems functions 
+1.Main Sub-Functions
+2.Feed the fruit
+3.Position and orient the fruit
+4.Hold the fruit securely
+5.Apply cutting force
+6.Slice / dice / segment the fruit
+7.Transmit power to the cutting mechanism
+8.Control cutting speed
+9.Collect the cut pieces
+10.Separate peel, seeds, or waste
+11.Ensure operator safety
+12.Prevent fruit damage and jamming
+13.Allow easy cleaning and maintenance
 
 
 
