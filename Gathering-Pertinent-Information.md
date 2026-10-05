@@ -1,4 +1,4 @@
-### Gathering Pertinent Information
+# Gathering Pertinent Information
 
 🍎 Project: Automatic Fruit Cutting Machine
 Problem:
