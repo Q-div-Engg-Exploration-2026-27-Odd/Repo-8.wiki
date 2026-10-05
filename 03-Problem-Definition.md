@@ -1,7 +1,7 @@
 ## Need Statement
 There is a need for an automatic fruit cutter to reduce manual effort, save time, improve cutting uniformity, and make fruit cutting faster, safer, and more efficient.
 
-### 1.1 Question and answer
+### 3.1 Question and answer
 | Sl.No | Questions                                                  | Answer                                                                       | Objective/Function/Constraint |
 | ----: | ---------------------------------------------------------- | ---------------------------------------------------------------------------- | ----------------------------- |
 |    1. | Should the machine be automatic or manual?                 | The machine should be automatic.                                             | Objective                     |
@@ -20,7 +20,7 @@ There is a need for an automatic fruit cutter to reduce manual effort, save time
 |   14. | Should the machine be easy to clean?                       | Yes, it should be easy to clean and maintain.                                | Objective                     |
 |   15. | How should the user know the cutting process is complete?  | An indicator should signal process completion.                               | Function                      |
 
-### 1.2 Basic Survey and Requirements
+### 3.2 Basic Survey and Requirements
 Table 2: Observation from a literature survey
 | Sl.No | Observation from Surveys | Requirements |
 |---|---|---|
@@ -31,7 +31,7 @@ Table 2: Observation from a literature survey
 | 5. | Materials to be used | Materials used for blades and contact parts must be non-toxic, food-grade, and rust-resistant. |
 | 6. | Slice uniformity | The machine should produce uniform, neat cuts without crushing or mashing the…
 
-### 1.3 Identifying Client's Objectives
+### 3.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
 ## 1.3 Objectives
 
@@ -44,7 +44,8 @@ Step 1: Prepare a list of design objectives
 
 ## Problem definition version 1.1 :-
 The problem is to design an automatic fruit and vegetable cutting machine that reduces the time and effort needed for food preparation. It should handle different types of fruits and vegetables and produce uniform cuts.
-### 1.4 Identify constraints
+
+### 3.4 Identify constraints
 Step 1: Prepare a list of design constraints
 
 | Sl.No | Constraints |
@@ -63,7 +64,7 @@ Step 1: Prepare a list of design constraints
 ## Problem definition version 1.2 :-
 The problem is to design an automatic fruit and vegetable cutting machine that reduces the time and effort needed for food preparation. It should handle different types of fruits and vegetables and produce uniform cuts.To design and develop a compact, portable, and budget-friendly fruit and vegetable cutting machine that safely cuts one unit at a time with uniform consistency. The system must ensure continuous and stable operation across selected fruit types while utilizing food-safe, non-toxic materials and enclosed moving parts to guarantee operator safety.
 
-### 1.5 Establish Functions
+### 3.5 Establish Functions
 Step 1: Prepare a list of design functions
 
 | Sl.No | Functions |
