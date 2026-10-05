@@ -105,7 +105,24 @@ Level 1: Sub-Functions
 
 ### 4.5.Morphological chart 
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+ 
+--
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
+<!--EndFragment-->
+</body>
+</html>
 
 
 
