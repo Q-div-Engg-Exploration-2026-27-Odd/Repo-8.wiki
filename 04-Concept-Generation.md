@@ -62,7 +62,7 @@ Level 1: Sub-Functions
 
 
 
-### 4.3. Function clustering 
+### 4.3. Morphological chart
 <img width="637" height="427" alt="image" src="https://github.com/user-attachments/assets/b59c2be1-2554-4b9e-a883-f0c50daec518" />
 
 
@@ -97,32 +97,6 @@ Level 1: Sub-Functions
 12.Prevent fruit damage and jamming
 
 13.Allow easy cleaning and maintenance
-
-
-
-
-
-
-### 4.5.Morphological chart 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
- 
---
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Microcontrollers | aurdino nano | respberry pi | aurdino uno | ESP32
-2 | Position fruit | Gravity feed chute | Rotating platform | Conveyor | Adjustable guide
-3 | Cut fruit | Circular blade | Guillotine blade | Rotary cutter | Reciprocating blade
-4 | Detect fruit | IR sensor | Ultrasonic sensor | Proximity sensor | Photoelectric sensor
-5 | Power the cutter | DC gear motor | Johnson motor | Stepper motor | Servo motor
-6 | Collect the cut pieces | Collection container | Tray | Basket | Removable box
-7 | Control cutting operation | Push button | slide button | rotary encoder | regulator switch
-
-<!--EndFragment-->
-</body>
-</html>
-
-
 
 ### 4.4 Generated Concepts 
 
