@@ -1,6 +1,5 @@
 ### PUGH CHART - CONCEPT EVALUATION.
 
-## Pugh Chart – Concept Selection
 
 | Design Objective | Weight | Design 1 | Design 2 | Design 3 (Datum) | Design 4 |
 |------------------|:------:|:--------:|:--------:|:----------------:|:--------:|
