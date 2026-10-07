@@ -1,16 +1,25 @@
 ### PUGH CHART - CONCEPT EVALUATION.
 
-| Design Objectives | Weight | Datum | Project 1 | Project 2 | Project 3 | Project 4 |
-|--------------------|:------:|:-----:|:---------:|:---------:|:---------:|:---------:|
-| Safety | 9 | Datum |  |  |  |  |
-| Cutting Efficiency | 8 | Datum |  |  |  |  |
-| Ease of Use | 7 | Datum |  |  |  |  |
-| Portability | 6 | Datum |  |  |  |  |
-| Hygiene & Easy Cleaning | 8 | Datum |  |  |  |  |
-| Cost | 6 | Datum |  |  |  |  |
-| **Score (+)** | - | **0** |  |  |  |  |
-| **Score (-)** | - | **0** |  |  |  |  |
-| **Total** | - | **0** |  |  |  |  |
+## Pugh Chart – Concept Selection
+
+| Design Objective | Weight | Design 1 | Design 2 | Design 3 (Datum) | Design 4 |
+|------------------|:------:|:--------:|:--------:|:----------------:|:--------:|
+| Safety | 9 | 0 | + | Datum | - |
+| Cutting Efficiency | 8 | 0 | + | Datum | + |
+| Ease of Use | 7 | - | + | Datum | 0 |
+| Portability | 6 | - | 0 | Datum | + |
+| Hygiene & Easy Cleaning | 8 | - | + | Datum | 0 |
+| Cost | 6 | - | 0 | Datum | + |
+| **Score (+)** | - | **0** | **32** | **0** | **20** |
+| **Score (-)** | - | **-27** | **0** | **0** | **-9** |
+| **Total Weighted Score** | - | **-27** | **32** | **0** | **11** |
+
+### Selected Concept
+
+**Design 2** is selected as the final concept because it obtained the highest
+weighted score of **+32**. Compared with the datum (Design 3), Design 2 provides
+better safety, cutting efficiency, ease of operation, and ease of cleaning,
+while maintaining comparable portability and estimated cost.
 
 ### 5.1 Justifications for score given
 ## Task 3: Justification for the Scores Given
