@@ -22,34 +22,35 @@ better safety, cutting efficiency, ease of operation, and ease of cleaning,
 while maintaining comparable portability and estimated cost.
 
 ### 5.1 Justifications for score given
+
 ## Task 3: Justification for the Scores Given
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |:----------:|-----------|:---------------:|-----------------------------|
-| **1** | Safety | 0 | Safety is comparable to the datum design. |
-| | Cutting Efficiency | - | Cutting is slower and less consistent than the datum. |
-| | Ease of Use | + | Simple operation makes it easier to use than the datum. |
-| | Portability | + | Compact design makes it easier to move and store. |
-| | Hygiene & Easy Cleaning | 0 | Cleaning and hygiene are similar to the datum. |
-| | Cost | + | Uses simpler components and has a lower estimated cost. |
-| **2** | Safety | + | Better protection reduces user contact with the cutting mechanism. |
-| | Cutting Efficiency | + | Provides faster and more consistent cutting. |
-| | Ease of Use | + | Requires less manual effort and is easy to operate. |
-| | Portability | 0 | Size and portability are comparable to the datum. |
-| | Hygiene & Easy Cleaning | + | Food-contact parts are easier to access and clean. |
-| | Cost | - | Additional control and safety components increase the cost. |
-| **3 (Datum)** | Safety | 0 | Reference design used for comparison. |
-| | Cutting Efficiency | 0 | Reference design used for comparison. |
-| | Ease of Use | 0 | Reference design used for comparison. |
-| | Portability | 0 | Reference design used for comparison. |
-| | Hygiene & Easy Cleaning | 0 | Reference design used for comparison. |
-| | Cost | 0 | Reference design used for comparison. |
-| **4** | Safety | 0 | Safety is comparable to the datum design. |
-| | Cutting Efficiency | + | Provides better cutting performance than the datum. |
-| | Ease of Use | 0 | Ease of operation is similar to the datum. |
-| | Portability | + | Compact construction makes it easier to move and store. |
-| | Hygiene & Easy Cleaning | - | Cutting components are comparatively difficult to access and clean. |
-| | Cost | + | Uses relatively simple and economical components. |
+| **Design 1** | Safety | 0 | Provides a controlled cutting arrangement, but safety is approximately comparable to the datum. |
+| | Cutting Efficiency | 0 | The cutting arrangement provides performance comparable to the datum design. |
+| | Ease of Use | - | The mechanism is more complex and may require more user handling than the datum. |
+| | Portability | - | The larger frame and mechanical arrangement make it comparatively difficult to move and store. |
+| | Hygiene & Easy Cleaning | - | More enclosed and interconnected components make the food-contact areas harder to access for cleaning. |
+| | Cost | - | The larger structure and additional mechanical components are expected to increase fabrication cost. |
+| **Design 2** | Safety | + | Gravity feeding and the enclosed reciprocating cutting region reduce direct user contact with the blade. |
+| | Cutting Efficiency | + | The DC geared motor and crank-driven reciprocating blade provide controlled and consistent cutting. |
+| | Ease of Use | + | Gravity feeding, IR fruit detection and automatic cutting reduce manual handling during operation. |
+| | Portability | 0 | The overall frame and motor arrangement give portability approximately comparable to the datum. |
+| | Hygiene & Easy Cleaning | + | The separate feed chute, cutting region and collection container provide better access for cleaning. |
+| | Cost | 0 | Although additional sensing and crank components are used, the overall construction cost is expected to remain comparable to the datum. |
+| **Design 3 (Datum)** | Safety | 0 | Reference design used as the basis for comparison. |
+| | Cutting Efficiency | 0 | Reference design used as the basis for comparison. |
+| | Ease of Use | 0 | Reference design used as the basis for comparison. |
+| | Portability | 0 | Reference design used as the basis for comparison. |
+| | Hygiene & Easy Cleaning | 0 | Reference design used as the basis for comparison. |
+| | Cost | 0 | Reference design used as the basis for comparison. |
+| **Design 4** | Safety | - | The loading and cutting arrangement may require greater user interaction near the cutting section than the datum. |
+| | Cutting Efficiency | + | Multiple feeding arrangements and the cutting chamber can support efficient processing of produce. |
+| | Ease of Use | 0 | The loading and discharge arrangement provides approximately similar ease of operation to the datum. |
+| | Portability | + | The relatively simple and compact frame arrangement makes the design easier to move. |
+| | Hygiene & Easy Cleaning | 0 | The cutting chamber and trays provide cleaning accessibility broadly comparable to the datum. |
+| | Cost | + | The simpler mechanism and reduced sensing/control requirements can lower the overall construction cost. |
 
 ### 5.2 Selected Design
 
