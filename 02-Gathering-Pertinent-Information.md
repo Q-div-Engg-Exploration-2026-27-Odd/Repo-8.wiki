@@ -23,7 +23,7 @@ Drive subsystem – motor provides rotary motion,
 Collection subsystem – collects the cut pieces,
 Container-level monitoring subsystem – detects when the container is full,
 Control subsystem – Arduino/ESP32 controls the sensors and motor.
-### 2.3. Important Components
+## 2.3. Important Components
 Component,
 Function,
 Motor,
