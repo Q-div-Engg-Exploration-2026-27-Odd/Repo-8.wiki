@@ -69,10 +69,19 @@ Level 1: Sub-Functions
 
 ### Design 1: 
 <img width="1136" height="1598" alt="WhatsApp Image 2026-10-07 at 9 00 04 AM (1)" src="https://github.com/user-attachments/assets/1551319a-d685-4f1d-8a84-17743eb24503" />
+
+
+
 ### Design 2:
 <img width="1600" height="1232" alt="WhatsApp Image 2026-10-07 at 9 00 04 AM" src="https://github.com/user-attachments/assets/b8c4d8c2-55bb-49a5-a802-237d36543ef8" />
+
+
+
 ### Design 3:
 <img width="1342" height="1598" alt="WhatsApp Image 2026-10-07 at 9 00 05 AM" src="https://github.com/user-attachments/assets/6dde7855-d4d3-4324-8067-c874219df67a" />
+
+
+
 ### Design 4:
 <img width="958" height="1280" alt="WhatsApp Image 2026-10-06 at 11 07 40 PM" src="https://github.com/user-attachments/assets/4a044eff-7989-4db9-ac3c-8aedc3442944" />
 
