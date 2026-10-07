@@ -27,6 +27,7 @@ Sub-System	Option A (Mechanical Rotary)	Option B (Linear/Reciprocating)	Option C
 3. Actuation Power	Electric AC Motor + Pulleys	Pneumatic Cylinder Actuator	High-torque DC Servo Motors
 4. Cutting Profile	Rotating Interchangeable Discs	Interlocking Grid Blade Net	3D Crosscut Blade Assembly
 Phase
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1bf15c0f-53af-4019-bd95-b8aaeb9404f2" />
 
 
 
