@@ -63,6 +63,8 @@ Level 1: Sub-Functions
 
 
 ### 4.3. Morphological chart
+<img width="996" height="427" alt="image" src="https://github.com/user-attachments/assets/4c78c5d8-3734-4720-a77d-300c471ed10a" />
+
 
 
 
