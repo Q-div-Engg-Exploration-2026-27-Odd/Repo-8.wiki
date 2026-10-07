@@ -17,6 +17,8 @@
 ### 5.2 Selected Design
 
 ### 5.3 Product Architecture
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/25921273-1213-4d08-b34c-1bbc74d3d506" />
+
 
 
 
