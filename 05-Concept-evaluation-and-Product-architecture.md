@@ -100,7 +100,7 @@ The selected concept (**Design 2**) is divided into three major subsystems:
 2. **Cutting & Drive System**
 3. **Sensing, Control & Collection System**
 
-## Subsystem Interaction Matrix
+Subsystem Interaction Matrix
 
 | Type of Interaction | Subsystem 1 ↔ Subsystem 2 | Subsystem 1 ↔ Subsystem 3 | Subsystem 2 ↔ Subsystem 3 |
 |:-------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
@@ -108,7 +108,7 @@ The selected concept (**Design 2**) is divided into three major subsystems:
 | **Data** |  | ✓ | ✓ |
 | **Material** | ✓ |  | ✓ |
 
-## Interaction Details
+Interaction Details
 
 | Subsystems | Interaction Details |
 |:----------:|---------------------|
@@ -116,6 +116,6 @@ The selected concept (**Design 2**) is divided into three major subsystems:
 | **Subsystem 1 ↔ Subsystem 3** | The IR sensor detects the presence of fruit in the feeding chute and sends a signal to the control system to initiate the cutting operation. |
 | **Subsystem 2 ↔ Subsystem 3** | The control system activates the DC geared motor and crank mechanism to operate the cutting blade. After cutting, the fruit pieces fall into the collection container, where the ultrasonic sensor monitors the fill level. |
 
-## Overall System Interaction
+Overall System Interaction
 
 **Fruit Input → Gravity Feed & Positioning → IR Detection → Control Signal → DC Geared Motor & Crank → Cutting Blade → Cut Fruit → Collection Container → Ultrasonic Level Detection**
