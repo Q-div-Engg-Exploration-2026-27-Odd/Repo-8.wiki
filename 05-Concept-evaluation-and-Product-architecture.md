@@ -1,20 +1,23 @@
 ### PUGH CHART - CONCEPT EVALUATION.
 
-| Design Objectives | Weight | Project 1 | Project 2 | Project 3 | Project 4 |
-|--------------------|:------:|:---------:|:---------:|:---------:|:---------:|
-| Safety | 9 | 0 | + | Datum | 0 |
-| Cutting Efficiency | 8 | - | + | Datum | + |
-| Ease of Use | 7 | + | + | Datum | 0 |
-| Portability | 6 | + | 0 | Datum | + |
-| Hygiene & Easy Cleaning | 8 | 0 | + | Datum | - |
-| Cost | 6 | + | - | Datum | + |
-| **Score (+)** | - | **19** | **32** | **0** | **20** |
-| **Score (-)** | - | **-8** | **-6** | **0** | **-8** |
-| **Total** | - | **11** | **26** | **0** | **12** |
+| Design Objectives | Weight | Datum | Project 1 | Project 2 | Project 3 | Project 4 |
+|--------------------|:------:|:-----:|:---------:|:---------:|:---------:|:---------:|
+| Safety | 9 | Datum |  |  |  |  |
+| Cutting Efficiency | 8 | Datum |  |  |  |  |
+| Ease of Use | 7 | Datum |  |  |  |  |
+| Portability | 6 | Datum |  |  |  |  |
+| Hygiene & Easy Cleaning | 8 | Datum |  |  |  |  |
+| Cost | 6 | Datum |  |  |  |  |
+| **Score (+)** | - | **0** |  |  |  |  |
+| **Score (-)** | - | **0** |  |  |  |  |
+| **Total** | - | **0** |  |  |  |  |
 
 ### 5.1 Justifications for score given
 
 ### 5.2 Selected Design
+
+<img width="1600" height="1232" alt="image" src="https://github.com/user-attachments/assets/ad144d25-a341-40f3-b4af-ec04f7c537dc" />
+
 
 
 
