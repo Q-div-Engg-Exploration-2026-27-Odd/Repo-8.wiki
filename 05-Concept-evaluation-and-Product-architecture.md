@@ -13,5 +13,25 @@
 | **Total** | - | **0** |  |  |  |  |
 
 ### 5.1 Justifications for score given
-###
 
+### 5.2 Selected Design
+
+### 5.3 Product Architecture
+
+
+
+### 5.4 Function Clustering 
+<img width="637" height="427" alt="function clustering" src="https://github.com/user-attachments/assets/f6b695de-2852-4e7a-9701-963fc6f50e66" />
+
+
+
+
+
+
+
+
+
+
+
+![alt](url)
+### 5.5 Interaction betweeen subsystems
