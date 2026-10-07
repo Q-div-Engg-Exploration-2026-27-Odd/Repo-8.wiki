@@ -13,6 +13,34 @@
 | **Total** | - | **0** |  |  |  |  |
 
 ### 5.1 Justifications for score given
+## Task 3: Justification for the Scores Given
+
+| Design No. | Objective | Score Allocated | Justification for the Score |
+|:----------:|-----------|:---------------:|-----------------------------|
+| **1** | Safety | 0 | Safety is comparable to the datum design. |
+| | Cutting Efficiency | - | Cutting is slower and less consistent than the datum. |
+| | Ease of Use | + | Simple operation makes it easier to use than the datum. |
+| | Portability | + | Compact design makes it easier to move and store. |
+| | Hygiene & Easy Cleaning | 0 | Cleaning and hygiene are similar to the datum. |
+| | Cost | + | Uses simpler components and has a lower estimated cost. |
+| **2** | Safety | + | Better protection reduces user contact with the cutting mechanism. |
+| | Cutting Efficiency | + | Provides faster and more consistent cutting. |
+| | Ease of Use | + | Requires less manual effort and is easy to operate. |
+| | Portability | 0 | Size and portability are comparable to the datum. |
+| | Hygiene & Easy Cleaning | + | Food-contact parts are easier to access and clean. |
+| | Cost | - | Additional control and safety components increase the cost. |
+| **3 (Datum)** | Safety | 0 | Reference design used for comparison. |
+| | Cutting Efficiency | 0 | Reference design used for comparison. |
+| | Ease of Use | 0 | Reference design used for comparison. |
+| | Portability | 0 | Reference design used for comparison. |
+| | Hygiene & Easy Cleaning | 0 | Reference design used for comparison. |
+| | Cost | 0 | Reference design used for comparison. |
+| **4** | Safety | 0 | Safety is comparable to the datum design. |
+| | Cutting Efficiency | + | Provides better cutting performance than the datum. |
+| | Ease of Use | 0 | Ease of operation is similar to the datum. |
+| | Portability | + | Compact construction makes it easier to move and store. |
+| | Hygiene & Easy Cleaning | - | Cutting components are comparatively difficult to access and clean. |
+| | Cost | + | Uses relatively simple and economical components. |
 
 ### 5.2 Selected Design
 
