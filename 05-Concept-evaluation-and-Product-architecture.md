@@ -14,12 +14,6 @@
 | **Score (-)** | - | **-27** | **0** | **0** | **-9** |
 | **Total Weighted Score** | - | **-27** | **32** | **0** | **11** |
 
-### Selected Concept
-
-**Design 2** is selected as the final concept because it obtained the highest
-weighted score of **+32**. Compared with the datum (Design 3), Design 2 provides
-better safety, cutting efficiency, ease of operation, and ease of cleaning,
-while maintaining comparable portability and estimated cost.
 
 ### 5.1 Justifications for score given
 
@@ -53,6 +47,11 @@ while maintaining comparable portability and estimated cost.
 | | Cost | + | The simpler mechanism and reduced sensing/control requirements can lower the overall construction cost. |
 
 ### 5.2 Selected Design
+
+**Design 2** is selected as the final concept because it obtained the highest
+weighted score of **+32**. Compared with the datum (Design 3), Design 2 provides
+better safety, cutting efficiency, ease of operation, and ease of cleaning,
+while maintaining comparable portability and estimated cost.
 
 <img width="1600" height="1232" alt="image" src="https://github.com/user-attachments/assets/ad144d25-a341-40f3-b4af-ec04f7c537dc" />
 
