@@ -23,7 +23,8 @@
 
 
 ### 5.4 Function Clustering 
-<img width="637" height="427" alt="function clustering" src="https://github.com/user-attachments/assets/f6b695de-2852-4e7a-9701-963fc6f50e66" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9d13f239-9998-42d2-9850-6112677db0bd" />
+
 
 
 
