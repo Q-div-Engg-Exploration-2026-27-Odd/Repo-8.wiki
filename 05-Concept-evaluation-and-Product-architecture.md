@@ -13,3 +13,11 @@
 | **Total** | - | **0** |  |  |  |  |
 
 ### 5.1 Justifications for score given
+
+### 5.2 Selected Design
+
+### 5.3 Product Architecture
+
+### 5.4 Function Clustering
+
+### 5.5 Interaction betweeen subsystems
