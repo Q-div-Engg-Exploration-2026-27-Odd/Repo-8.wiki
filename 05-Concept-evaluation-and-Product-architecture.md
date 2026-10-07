@@ -91,5 +91,5 @@ while maintaining comparable portability and estimated cost.
 
 
 
-![alt](url)
+
 ### 5.5 Interaction betweeen subsystems
