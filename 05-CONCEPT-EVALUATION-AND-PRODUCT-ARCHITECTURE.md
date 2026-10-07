@@ -1,6 +1,4 @@
-Project key
- 
-### Concept Selection – Weighted Decision Matrix
+### PUGH CHART - CONCEPT EVALUATION.
 
 | Design Objectives | Weight | Datum | Project 1 | Project 2 | Project 3 | Project 4 |
 |--------------------|:------:|:-----:|:---------:|:---------:|:---------:|:---------:|
