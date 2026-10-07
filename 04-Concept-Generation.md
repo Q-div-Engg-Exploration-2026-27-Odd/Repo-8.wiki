@@ -27,7 +27,7 @@ Sub-System	Option A (Mechanical Rotary)	Option B (Linear/Reciprocating)	Option C
 3. Actuation Power	Electric AC Motor + Pulleys	Pneumatic Cylinder Actuator	High-torque DC Servo Motors
 4. Cutting Profile	Rotating Interchangeable Discs	Interlocking Grid Blade Net	3D Crosscut Blade Assembly
 Phase
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1bf15c0f-53af-4019-bd95-b8aaeb9404f2" />
+
 
 
 
@@ -64,7 +64,8 @@ Level 1: Sub-Functions
 
 
 ### 4.3. Morphological chart
-<img width="637" height="427" alt="image" src="https://github.com/user-attachments/assets/b59c2be1-2554-4b9e-a883-f0c50daec518" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3ab2e5ac-2172-42ad-90b2-5da8eb91d014" />
 
 ### 4.4 Generated Concepts 
 
