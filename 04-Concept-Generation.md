@@ -65,7 +65,8 @@ Level 1: Sub-Functions
 
 ### 4.3. Morphological chart
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3ab2e5ac-2172-42ad-90b2-5da8eb91d014" />
+<img width="996" height="427" alt="image" src="https://github.com/user-attachments/assets/82d97131-9d42-43c6-855b-1cdc668a64bb" />
+
 
 ### 4.4 Generated Concepts 
 
