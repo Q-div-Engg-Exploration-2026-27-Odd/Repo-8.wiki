@@ -1,120 +1,114 @@
-Project: Automatic Fruit Cutting Machine
-Problem:
-Manual fruit cutting takes time, requires continuous human effort, and may result in uneven cutting.
-Objective:
-To design a simple fruit-cutting machine that can cut fruits with less human effort using a crank mechanism and sensors.
 
-## 2.1. Main Working
-Fruit is placed into the hopper,
-The fruit moves through the feeding path,
-A sensor detects the fruit,
-A motor drives the crank mechanism,
-The crank converts rotary motion into reciprocating motion,
-The reciprocating blade moves up and down to cut the fruit,
-Cut pieces fall into the collection container,
-A sensor can monitor the container level and stop the system when it becomes full.
+## Pertinent Information
 
-## 2.2. Main Subsystems
-Fruit feeding subsystem – guides the fruit into the cutting area,
-Fruit detection subsystem – detects the presence of fruit,
-Cutting subsystem – blade performs the cutting,
-Crank mechanism subsystem – converts rotary motion to reciprocating motion,
-Drive subsystem – motor provides rotary motion,
-Collection subsystem – collects the cut pieces,
-Container-level monitoring subsystem – detects when the container is full,
-Control subsystem – Arduino/ESP32 controls the sensors and motor.
-## 2.3. Important Components
-Component,
-Function,
-Motor,
-Provides rotary motion,
-Crank mechanism,
-Converts rotary motion to reciprocating motion,
-Blade,
-Cuts the fruit,
-Arduino/ESP32,
-Controls the system,
-Photoelectric/IR sensor,
-Detects fruit,
-Ultrasonic/capacitive sensor,
-Detects container level,
-Motor driver,
-Controls motor power,
-Hopper,
-Holds and guides fruit,
-Container,
-Collects cut pieces.
+### Introduction
 
-## 2.4. Key Mechanism
-Motor → Crank → Connecting rod → Blade
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
+Fruit cutting is an essential activity in households, restaurants, juice centres, and food-processing industries. Traditional fruit-cutting methods require continuous manual effort, consume time, and may result in uneven cutting. Manual cutting also involves the risk of injuries and becomes less efficient when handling multiple fruits.
 
-<head>
+To overcome these limitations, an **Automated Fruit Cutting Machine** is proposed. The machine aims to automate the fruit-cutting process using a conveyor belt, sensors, motors, and a cutting mechanism. The system is designed to reduce manual involvement, improve cutting consistency, and make the process more convenient.
 
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/PRATHI~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/PRATHI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:"Aptos Narrow", sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
--->
-</style>
-</head>
+### Proposed System
 
-<body link="#467886" vlink="#96607D">
+The proposed machine uses an **Arduino-based control system** to coordinate fruit transportation, detection, cutting, and collection.
 
+A conveyor belt transports the fruit from the input section towards the cutting area. An infrared (IR) sensor detects the fruit when it reaches the required position and sends a signal to the Arduino microcontroller.
 
-CUNFAN CF-702 Smart Vegetable Cutter – Operational Functions and   Process Flow |   |  
--- | -- | --
-Step No. | Function | Process Description | Stage Type | Column1 | Column2
-1 | Feeding | Fruit/vegetable is placed into   the machine | Operational Flow |  
-2 | Conveying | Conveyor   moves the material toward the cutter | Operational Flow |  
-3 | Detection | Sensors monitor the operation | Operational Flow |  
-4 | Cutting | Cutting   mechanism cuts the material | Operational Flow |  
-5 | Collection | Cut pieces are collected at the   output | Operational Flow |  
-— | Safety Control | Sensors help stop the machine when required | System Monitoring /   Protection
+The Arduino stops the conveyor belt and activates the cutting mechanism. A motor-driven blade moves downward to cut the fruit and then returns to its original position.
 
+After the cutting operation is completed, the conveyor belt starts moving again and transfers the cut fruit pieces into a collection container. The process can be repeated for successive fruits.
 
+### Major Components Required
 
-</body>
+| Component | Function |
+|-----------|----------|
+| Arduino Board | Controls and coordinates the machine operations |
+| Conveyor Belt | Transports fruits towards the cutting section |
+| DC Motor | Drives the conveyor belt |
+| IR Sensor | Detects fruits at the cutting position |
+| Cutting Blade | Performs the fruit-cutting operation |
+| Cutting Actuator | Provides movement to the cutting blade |
+| Motor Driver | Controls motor operation |
+| 3D-Printed Frame | Supports the mechanical components |
+| Fruit Holder | Maintains fruit position during cutting |
+| Collection Container | Collects the cut fruit pieces |
+| Power Supply | Provides electrical power to the system |
+| Safety Enclosure | Prevents accidental contact with the blade |
 
-</html>
+### Working Principle
 
+The automated fruit-cutting machine operates through the following steps:
+
+1. **Fruit Feeding:** The fruit is placed on the conveyor belt at the input section.
+
+2. **Fruit Transportation:** The conveyor belt moves the fruit towards the cutting section.
+
+3. **Fruit Detection:** An IR sensor detects the fruit when it reaches the designated cutting position.
+
+4. **Conveyor Stopping:** The Arduino receives the sensor signal and stops the conveyor motor.
+
+5. **Cutting Operation:** The cutting mechanism moves downward and cuts the fruit.
+
+6. **Blade Retraction:** After cutting, the blade returns to its initial position.
+
+7. **Fruit Collection:** The conveyor belt restarts and transports the cut fruit pieces into a collection container.
+
+8. **Cycle Repetition:** The system becomes ready to process the next fruit.
+
+### Important Design Considerations
+
+The following factors are considered during the design and development of the machine:
+
+- **Compact Design:** The machine should occupy minimum space and be easy to handle.
+
+- **Low Cost:** Affordable electronic components and 3D-printed parts should be used to reduce manufacturing costs.
+
+- **Cutting Efficiency:** The cutting mechanism should provide sufficient force for cutting selected fruits.
+
+- **Accurate Detection:** Sensors should reliably identify fruits at the cutting position.
+
+- **Proper Synchronization:** The conveyor belt and cutting mechanism must operate in a coordinated sequence.
+
+- **Fruit Stability:** A suitable holder or guide should prevent fruits from rolling or moving during cutting.
+
+- **Safety:** A protective enclosure and emergency stop mechanism should be incorporated to reduce the risk of injuries.
+
+- **Ease of Maintenance:** The machine should allow convenient cleaning, assembly, and replacement of components.
+
+### Applications
+
+The proposed automated fruit-cutting machine has potential applications in:
+
+- Restaurants and hotels
+- Juice centres and cafeterias
+- Small-scale fruit-processing units
+- Food preparation facilities
+- Engineering laboratories
+- Educational automation projects
+
+### Expected Outcome
+
+The expected outcome of this project is to develop a **low-cost, compact, and functional automated fruit-cutting prototype** using 3D printing, Arduino programming, sensors, and mechanical components.
+
+The prototype aims to demonstrate:
+
+1. Automatic transportation of fruits using a conveyor belt.
+2. Sensor-based detection of fruits.
+3. Controlled operation of the cutting mechanism.
+4. Automatic collection of cut fruit pieces.
+5. Reduced manual involvement in the cutting process.
+6. Integration of mechanical and electronic systems.
+
+The initial prototype will focus on cutting selected fruits of suitable size and hardness.
+
+### Future Scope
+
+The machine can be further improved by incorporating:
+
+- Automatic fruit feeding mechanisms.
+- Adjustable cutting sizes and blade arrangements.
+- Multiple cutting blades for different cutting patterns.
+- An optional fruit-peeling mechanism.
+- Improved sensors for detecting different fruit sizes.
+- Enhanced safety and automated cleaning features.
+
+The project demonstrates how basic automation and mechanical design can be combined to develop a practical solution for everyday food preparation tasks.
