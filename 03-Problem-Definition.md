@@ -4,8 +4,6 @@ There is a need to develop a **low-cost, safe, and efficient automated fruit-cut
 
 ### 3.1 Question and answer
 
-## 3.1 Question and Answer
-
 | Sl.No | Questions | Answer | Objective/Function/Constraint |
 |---|---|---|---|
 | 1 | Should the machine be automatic or manual? | The machine should perform cutting automatically after the fruit is placed. | Objective |
@@ -29,15 +27,20 @@ There is a need to develop a **low-cost, safe, and efficient automated fruit-cut
 
 
 ### 3.2 Basic Survey and Requirements
-Table 2: Observation from a literature survey
+
+**Table 2: Observations from a Literature Survey**
+
 | Sl.No | Observation from Surveys | Requirements |
 |---|---|---|
-| 1. | Weight of Machine | It should be lightweight, compact, and easy to transport. |
-| 2. | Cutting speed & rate | The machine should perform fast continuous cutting operations without jamming. |
-| 3. | Cost | Machine should be built with minimal budget and low manufacturing cost. |
-| 4. | Safety & enclosure | The cutting blades must be completely enclosed with a safety cutoff switch. |
-| 5. | Materials to be used | Materials used for blades and contact parts must be non-toxic, food-grade, and rust-resistant. |
-| 6. | Slice uniformity | The machine should produce uniform, neat cuts without crushing or mashing the…
+| 1 | Weight of Machine | The machine should be lightweight, compact, and portable, weighing less than 5 kg. |
+| 2 | Cutting Speed & Efficiency | The machine should cut at least 2 fruits per minute with minimum delay and without jamming. |
+| 3 | Cost | The machine should be developed using affordable components and 3D-printed parts to minimize manufacturing costs. |
+| 4 | Safety & Enclosure | The cutting mechanism should have a transparent protective enclosure and an emergency stop system. |
+| 5 | Materials to be Used | The frame should be made mainly from 3D-printed components, while the cutting blade and food-contact parts should use suitable food-safe materials. |
+| 6 | Cutting Uniformity | The machine should produce neat and consistent fruit pieces without excessive crushing or damage. |
+| 7 | Automation & Control | Sensors and an Arduino microcontroller should coordinate fruit detection, conveyor movement, and automatic cutting. |
+| 8 | Ease of Operation & Maintenance | The machine should be user-friendly, easy to clean, and simple to maintain, with minimal manual involvement. |
+
 
 ### 3.3 Identifying Client's Objectives
 Step 1: Prepare a list of design objectives
