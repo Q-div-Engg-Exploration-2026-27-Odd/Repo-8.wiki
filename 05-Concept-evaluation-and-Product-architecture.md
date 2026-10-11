@@ -51,7 +51,8 @@ weighted score of **+32**. Compared with the datum (Design 3), Design 2 provides
 better safety, cutting efficiency, ease of operation, and ease of cleaning,
 while maintaining comparable portability and estimated cost.
 
-<img width="1600" height="1232" alt="image" src="https://github.com/user-attachments/assets/ad144d25-a341-40f3-b4af-ec04f7c537dc" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/a1b3f8a5-3cc8-412d-91e9-4641e85ad663" />
+
 
 
 
