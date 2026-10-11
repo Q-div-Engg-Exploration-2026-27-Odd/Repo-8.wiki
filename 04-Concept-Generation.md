@@ -29,13 +29,13 @@ Sub-functions
 7. Discharge: Restart the conveyor and transfer cut pieces to the collection container.
 8. Control: Coordinate the sensor, conveyor motor, and cutting mechanism.
 Expected outcome: A compact, low-cost prototype that reduces manual effort, improves cutting consistency, and demonstrates basic automation in fruit processing.
-Phase 2: Functional Decomposition
+* Functional Decomposition
 Break down the fruit cutting machine into its core functional sub-systems.
  This allows engineering teams to brainstorm isolated mechanisms for each task:
 [Fruit Input / Hopper] ➔ [Positioning / Feeding] ➔ [Cutting Mechanism] ➔ [Discharge / Collection]
 
 
-Phase 3: Concept Generation (Morphological Matrix)
+* Concept Generation (Morphological Matrix)
 By combining different mechanical answers for each sub-system, engineers can map out several distinct machine concepts:
 Sub-System	Option A (Mechanical Rotary)	Option B (Linear/Reciprocating)	Option C (Centrifugal / Pneumatic)
 1. Feeding Unit	Gravity-fed Hopper	Manual Pusher / Ram	Automated Conveyor Belt
