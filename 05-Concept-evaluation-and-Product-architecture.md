@@ -72,13 +72,15 @@ while maintaining comparable portability and estimated cost.
 
 
 ### 5.3 Product Architecture
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/25921273-1213-4d08-b34c-1bbc74d3d506" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e528804b-665b-42a3-834c-7fd6433caf57" />
+
 
 
 
 
 ### 5.4 Function Clustering 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9d13f239-9998-42d2-9850-6112677db0bd" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c6e6ac5e-2fcc-431d-be2a-33d01e18045d" />
+
 
 
 
