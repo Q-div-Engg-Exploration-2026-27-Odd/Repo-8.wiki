@@ -1,18 +1,34 @@
 ### 4.1.Establishing functions
 
 
-Phase 1: Establish Product Design Specifications (PDS)
-Before generating concepts, core constraints must be clearly defined:
+Establishing Function of the Automated Fruit-Cutting Machine
+Main Function: To automatically cut fruits into pieces using a conveyor belt, a fruit-detection sensor, and an automated cutting mechanism with minimal manual effort.
+Establishing Function in Box Format
+ESTABLISHING FUNCTION
+Automated Fruit-Cutting Machine
+Automatically transport, detect, position, cut, and collect fruits with minimal human intervention.
 
-• Food Safety Standards: All contacting components must use food-grade Stainless Steel (SS304 or SS316). The assembly must feature a split, detachable design for easy washing to avoid microbial contamination.
+Functional Inputs and Outputs
+INPUTS
+Whole fruits • Electrical energy • Human command
 
-• Input Diversity: The machine must accommodate varying fruit properties (e.g., soft fibers in mangoes, hard cores in apples, and slippery surfaces in citrus).
+MAIN FUNCTION
+Transport and automatically cut fruits using a sensor-controlled conveyor and cutting mechanism.
 
-• Output Capabilities: Capabilities should target uniform slicing, dicing, or cubing (such as standard 10mm or 15mm cubes) with minimal juice loss.
+OUTPUTS
+Cut fruit pieces • Fruit waste or juice, if produced
 
-• Target Capacity: Small-to-mid scale automation typically targets 50 to 100g/h
 
-
+Sub-functions
+1. Feed: Accept whole fruits at the input.
+2. Transport: Move fruits using the conveyor belt.
+3. Detect: Sense the presence of a fruit at the cutting position.
+4. Position: Stop and hold the fruit in the cutting zone.
+5. Cut: Move the blade downward to cut the fruit.
+6. Reset: Return the blade to its initial position.
+7. Discharge: Restart the conveyor and transfer cut pieces to the collection container.
+8. Control: Coordinate the sensor, conveyor motor, and cutting mechanism.
+Expected outcome: A compact, low-cost prototype that reduces manual effort, improves cutting consistency, and demonstrates basic automation in fruit processing.
 Phase 2: Functional Decomposition
 Break down the fruit cutting machine into its core functional sub-systems.
  This allows engineering teams to brainstorm isolated mechanisms for each task:
