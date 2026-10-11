@@ -1,5 +1,6 @@
 ## Need Statement
-There is a need for an automatic fruit cutter to reduce manual effort, save time, improve cutting uniformity, and make fruit cutting faster, safer, and more efficient.
+
+There is a need to develop a **low-cost, safe, and efficient automated fruit-cutting machine** that reduces manual effort, saves time, and ensures uniform cutting using sensors and a conveyor belt mechanism.
 
 ### 3.1 Question and answer
 | Sl.No | Questions                                                  | Answer                                                                       | Objective/Function/Constraint |
