@@ -3,23 +3,30 @@
 There is a need to develop a **low-cost, safe, and efficient automated fruit-cutting machine** that reduces manual effort, saves time, and ensures uniform cutting using sensors and a conveyor belt mechanism.
 
 ### 3.1 Question and answer
-| Sl.No | Questions                                                  | Answer                                                                       | Objective/Function/Constraint |
-| ----: | ---------------------------------------------------------- | ---------------------------------------------------------------------------- | ----------------------------- |
-|    1. | Should the machine be automatic or manual?                 | The machine should be automatic.                                             | Objective                     |
-|    2. | Should the machine be fixed or portable?                   | The machine should be portable.                                              | Objective                     |
-|    3. | What should be the maximum weight of the machine?          | Less than 5 kg.                                                              | Constraint                    |
-|    4. | What should be the size of the machine?                    | Approximately 1.5 ft × 1 ft × 1.5 ft.                                        | Constraint                    |
-|    5. | How fast should the machine cut the fruits?                | At least 2 fruits per minute.                                                | Constraint                    |
-|    6. | What type of fruits and vegetables should the machine cut? | Common fruits and vegetables such as apples, bananas, potatoes, and carrots. | Constraint                    |
-|    7. | Should the machine be user-friendly?                       | Yes, it should be easy to operate.                                           | Objective                     |
-|    8. | What functions should the machine perform?                 | It should detect, hold, and cut the fruit automatically.                     | Function                      |
-|    9. | How should the fruit be positioned?                        | The fruit should be placed securely on the cutting platform.                 | Function                      |
-|   10. | How should the cutting mechanism operate?                  | A motor-driven mechanism should move the blade repeatedly.                   | Function                      |
-|   11. | How can consistent cutting be achieved?                    | By maintaining stable fruit positioning and uniform blade movement.          | Function                      |
-|   12. | What safety feature is required?                           | A protective guard should be provided around the moving blade.               | Constraint                    |
-|   13. | How much should the machine cost?                          | The target cost should be within ₹4000.                                      | Constraint                    |
-|   14. | Should the machine be easy to clean?                       | Yes, it should be easy to clean and maintain.                                | Objective                     |
-|   15. | How should the user know the cutting process is complete?  | An indicator should signal process completion.                               | Function                      |
+
+## 3.1 Question and Answer
+
+| Sl.No | Questions | Answer | Objective/Function/Constraint |
+|---|---|---|---|
+| 1 | Should the machine be automatic or manual? | The machine should perform cutting automatically after the fruit is placed. | Objective |
+| 2 | Should the machine be portable or fixed? | The machine should be compact and portable. | Objective |
+| 3 | What should be the maximum weight of the machine? | Less than 5 kg. | Constraint |
+| 4 | What should be the approximate dimensions? | Within 45 × 30 × 40 cm. | Constraint |
+| 5 | How fast should the machine cut fruits? | Target of at least 2 fruits per minute. | Constraint |
+| 6 | What types of fruits should it cut? | Selected fruits such as apples and bananas. | Constraint |
+| 7 | How should fruits move inside the machine? | A motor-driven conveyor belt should transport the fruits. | Function |
+| 8 | How should the machine detect fruits? | A sensor should detect the fruit at the cutting position. | Function |
+| 9 | How should fruits be held during cutting? | A fruit holder should prevent movement during cutting. | Function |
+| 10 | How should the cutting mechanism operate? | A motor-driven blade should move downward and return after cutting. | Function |
+| 11 | What should happen after cutting? | The conveyor should transfer the cut fruit into a collection container. | Function |
+| 12 | What material should be used for construction? | Mainly 3D-printed parts with a suitable cutting blade. | Constraint |
+| 13 | Should the cutting process be visible? | Yes, the cutting operation should be visible through a protective enclosure. | Objective |
+| 14 | Should the machine be safe to operate? | Yes, it should prevent accidental contact with the blade. | Objective |
+| 15 | What should be the approximate budget? | Within Rs. 5,000, subject to component selection. | Constraint |
+| 16 | Should the machine be easy to operate? | Yes, it should require minimal human intervention. | Objective |
+| 17 | How should the machine be controlled? | An Arduino should coordinate the motors, sensor, and cutting mechanism. | Function |
+| 18 | Should the machine be easy to clean? | Yes, food-contact components should be removable and washable. | Objective |
+
 
 ### 3.2 Basic Survey and Requirements
 Table 2: Observation from a literature survey
