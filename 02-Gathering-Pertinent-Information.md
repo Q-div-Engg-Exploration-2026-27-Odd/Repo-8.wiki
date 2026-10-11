@@ -1,13 +1,13 @@
 
 ## Pertinent Information
 
-### Introduction
+### 2.1 Introduction
 
 Fruit cutting is an essential activity in households, restaurants, juice centres, and food-processing industries. Traditional fruit-cutting methods require continuous manual effort, consume time, and may result in uneven cutting. Manual cutting also involves the risk of injuries and becomes less efficient when handling multiple fruits.
 
 To overcome these limitations, an **Automated Fruit Cutting Machine** is proposed. The machine aims to automate the fruit-cutting process using a conveyor belt, sensors, motors, and a cutting mechanism. The system is designed to reduce manual involvement, improve cutting consistency, and make the process more convenient.
 
-### Proposed System
+### 2.2 Proposed System
 
 The proposed machine uses an **Arduino-based control system** to coordinate fruit transportation, detection, cutting, and collection.
 
@@ -17,7 +17,7 @@ The Arduino stops the conveyor belt and activates the cutting mechanism. A motor
 
 After the cutting operation is completed, the conveyor belt starts moving again and transfers the cut fruit pieces into a collection container. The process can be repeated for successive fruits.
 
-### Major Components Required
+### 2.3 Major Components Required
 
 | Component | Function |
 |-----------|----------|
@@ -34,7 +34,7 @@ After the cutting operation is completed, the conveyor belt starts moving again 
 | Power Supply | Provides electrical power to the system |
 | Safety Enclosure | Prevents accidental contact with the blade |
 
-### Working Principle
+### 2.4 Working Principle
 
 The automated fruit-cutting machine operates through the following steps:
 
@@ -74,7 +74,7 @@ The following factors are considered during the design and development of the ma
 
 - **Ease of Maintenance:** The machine should allow convenient cleaning, assembly, and replacement of components.
 
-### Applications
+### 2.5 Applications
 
 The proposed automated fruit-cutting machine has potential applications in:
 
@@ -85,7 +85,7 @@ The proposed automated fruit-cutting machine has potential applications in:
 - Engineering laboratories
 - Educational automation projects
 
-### Expected Outcome
+### 2.6 Expected Outcome
 
 The expected outcome of this project is to develop a **low-cost, compact, and functional automated fruit-cutting prototype** using 3D printing, Arduino programming, sensors, and mechanical components.
 
@@ -100,7 +100,7 @@ The prototype aims to demonstrate:
 
 The initial prototype will focus on cutting selected fruits of suitable size and hardness.
 
-### Future Scope
+### 2.7 Future Scope
 
 The machine can be further improved by incorporating:
 
