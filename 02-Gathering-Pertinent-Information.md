@@ -112,3 +112,6 @@ The machine can be further improved by incorporating:
 - Enhanced safety and automated cleaning features.
 
 The project demonstrates how basic automation and mechanical design can be combined to develop a practical solution for everyday food preparation tasks.
+
+### Existing video
+https://www.youtube.com/watch?v=xhMys1lY8Yw
