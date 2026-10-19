@@ -1,4 +1,6 @@
 
+
+
 ## Pertinent Information
 
 ### 2.1 Introduction
@@ -115,3 +117,5 @@ The project demonstrates how basic automation and mechanical design can be combi
 
 ### Existing video
 https://www.youtube.com/watch?v=xhMys1lY8Yw
+
+<img width="1131" height="930" alt="Screenshot 2026-10-19 141308" src="https://github.com/user-attachments/assets/81261250-aa6f-41d1-9124-08e5f521e771" />
