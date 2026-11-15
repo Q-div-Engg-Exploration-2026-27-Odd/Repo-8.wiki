@@ -42,3 +42,8 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 • Design Torque: 0.207 * 1.50 = 0.31 N.m(3.16 kg.cm)
 
 
+
+
+## 7.3 Motor Selection 
+
+
