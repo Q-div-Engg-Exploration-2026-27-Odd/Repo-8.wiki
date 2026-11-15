@@ -38,14 +38,15 @@ view 2:
 
 
 
-## 6.4 Circuit Diagram 
+## 6.4 Circuit Diagram
+<img width="1200" height="896" alt="0d90367a-eb87-49df-bcc8-8c66f5822cb2" src="https://github.com/user-attachments/assets/421f380b-1091-49f8-9e9b-40371cc467d8" />
 
 
 
 
 
 
-Major Components
+
 
 
 
@@ -61,7 +62,9 @@ Major Components
 
 
 
-Operating sequence 
+
+<img width="714" height="1280" alt="9331dd8c-b87e-4501-9196-2465e7516095" src="https://github.com/user-attachments/assets/f186a818-ef02-48c7-8942-bb2603283f94" />
+
 
 
 
