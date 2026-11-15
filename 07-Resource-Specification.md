@@ -44,8 +44,8 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 
-## 7.3 Motor Selection 
-3.1 Conveyor Drive Motor 
+## 7.4 Motor Selection 
+4.1 Conveyor Drive Motor 
 • Selected Motor: 12V DC Geared Motor (60 RPM)
 
 
@@ -58,7 +58,7 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 • Reason for Selection: Delivers steady, low-speed, high-torque rotation to move fruits smoothly without slipping or rolling off the belt.
 
 
-3.2 Cutting Mechanism Actuator 
+4.2 Cutting Mechanism Actuator 
 • Selected Motor: NEMA 17 Stepper Motor (with T8 Lead Screw) (or a 12V 100N Linear Actuator)
 
 
