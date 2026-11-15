@@ -71,3 +71,7 @@ view 2:
 
 
 ## 6.6 Summary
+The Automated Fruit Cutting Machine is an Arduino-controlled, box-enclosed system that safely and hygienically slices fruits without manual effort. A DC motor-driven conveyor feeds fruit into the cutting chamber, where an IR sensor detects its position and triggers a high-torque actuator to execute clean, uniform cuts into a collection tray.
+
+
+
