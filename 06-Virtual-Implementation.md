@@ -1,2 +1,6 @@
-##6.1 
-<img width="1553" height="672" alt="image" src="https://github.com/user-attachments/assets/e774d2d9-71d7-4737-817d-6a51afe9b3de" />
+##6.1 Introduction 
+An Automated Fruit Cutting Machine is an electromechanical system designed to slice, dice, or chop whole fruits quickly, uniformly, and hygienically inside an enclosed safety housing. By combining automated feeding, optical sensing, and precision blade actuation, it eliminates manual labor bottlenecks while maintaining strict food-safety standards.
+
+Overview
+
+Manual fruit cutting in commercial kitchens, juice bars, and food-processing units is time-consuming, inconsistent, and carries a high risk of accidental injury. This automated box-type cutting machine solves these problems by guiding fruits along a food-grade intake conveyor into a shielded cutting chamber. Once an optical sensor detects the fruit in position, a mechanical gripper holds it steady while high-grade stainless steel blades execute clean, uniform cuts before discharging the pieces into a collection bin.
