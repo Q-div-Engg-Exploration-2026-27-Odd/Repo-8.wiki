@@ -45,5 +45,28 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 ## 7.3 Motor Selection 
+3.1 Conveyor Drive Motor 
+• Selected Motor: 12V DC Geared Motor (60 RPM)
 
+
+• Rated Torque:2.0 to 3.0kg .cm 
+
+
+• Key Specs: 12V DC,0.5to 1.0A load current, metal gearbox
+
+
+• Reason for Selection: Delivers steady, low-speed, high-torque rotation to move fruits smoothly without slipping or rolling off the belt.
+
+
+3.2 Cutting Mechanism Actuator 
+• Selected Motor: NEMA 17 Stepper Motor (with T8 Lead Screw) (or a 12V 100N Linear Actuator)
+
+
+• Rated Torque / Force: 2kg.cm holding torque /100 N linear force (exceeds 2.1kg.cm) and (65N slicing requirement)
+
+
+• Key Specs: 12V–24V DC,1.2 to 1.5A per phase, 1.8 degree step angle
+
+
+• Reason for Selection: Provides high axial force and precise stroke control so the blade slices cleanly through firm fruits and stops at exact upper and lower limits.
 
