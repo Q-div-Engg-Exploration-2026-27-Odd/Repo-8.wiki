@@ -3,4 +3,42 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 ## 7.2 Components used 
- 
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/b5841f71-c458-4d99-b676-a1be6e24a39b" />
+
+
+## 7.3 Load and Torque calculations 
+
+1. Conveyor Belt Torque (2 Fruits)
+
+• Given: mf = 0.40kg,mb=0.30kg,mu=0.3,r=0.025m,g=9.81m/s^2,FoS = 1.5
+
+
+• Total Mass(M): 0.40 + 0.30 = 0.70 kg
+
+
+• Normal Force(N): 0.70 * 9.81 = 6.87
+
+
+• Frictional Force: 0.3 * 6087 = 2.06N 
+
+
+• Roller Torque: 2.06 * 0.025 = 0.052N.m 
+
+
+• Design Torque: 0.052 * 1.5 = 0.078N.m(0.80 kg.cm) 
+
+
+
+2. Cutting Actuator Torque (1 Fruit per Cut)
+
+• Given: F_cut = 60N ,Wc=5N, p=0.008m, n=0.40, FoS=1.5
+
+
+• Total Load F(total): 60 + 5 = 65N
+
+
+• Cutting Torque (Tcut): 65*0.008/2*3.14*0.04 =0.207N.m  
+
+• Design Torque: 0.207 * 1.50 = 0.31 N.m(3.16 kg.cm)
+
+
