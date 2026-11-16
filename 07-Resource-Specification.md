@@ -83,19 +83,19 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 
-### 7.7 Final selection summary
+## 7.7 Final selection summary
 
 
 
 
 
-### 7.8 Safety and design notes 
+## 7.8 Safety and design notes 
 
 
 
 
 
-### 7.9 Conclusion  
+## 7.9 Conclusion  
 
 
 
