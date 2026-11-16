@@ -70,3 +70,6 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 • Reason for Selection: Provides high axial force and precise stroke control so the blade slices cleanly through firm fruits and stops at exact upper and lower limits.
 
+### 7.5 Power Requirements
+
+<img width="962" height="645" alt="Screenshot 2026-11-16 094144" src="https://github.com/user-attachments/assets/12302a27-bc05-4167-8c9b-0cfe2b26ba3d" />
