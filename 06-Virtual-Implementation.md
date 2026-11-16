@@ -87,7 +87,8 @@ view 3:
 
 
 ## 6.4 Circuit Diagram
-<img width="1200" height="896" alt="0d90367a-eb87-49df-bcc8-8c66f5822cb2" src="https://github.com/user-attachments/assets/421f380b-1091-49f8-9e9b-40371cc467d8" />
+<img width="1452" height="1083" alt="image" src="https://github.com/user-attachments/assets/ce36f19d-d748-4498-a894-09dc51a139b4" />
+
 
 
 
