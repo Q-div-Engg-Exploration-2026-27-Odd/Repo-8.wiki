@@ -105,9 +105,93 @@ Before using a battery, confirm that its voltage range is safe for the motors, d
 *Verify the blade, cutter force, motor temperature, and current before regular operation.
 
 
+## 7.9 Bill of materials
+
+The following Bill of Materials lists the mechanical, electrical, and electronic components required to develop the proposed Automatic Fruit Cutting and Dispensing Machine.
+
+## 1. Mechanical Components
+
+| Sl. No. | Component | Specification / Material | Quantity |
+|:---:|---|---|:---:|
+| 1 | Conveyor Belt | 35 mm width, flexible rubber/PVC | 1 |
+| 2 | Conveyor Rollers | 30 mm diameter, 3D-printed | 2 |
+| 3 | Base Frame and Supporting Legs | 3D-printed PLA/PETG | 1 Set |
+| 4 | Slider-Crank Mechanism | 3D-printed crank, 65 mm connecting rod and slider | 1 Set |
+| 5 | Cutting Blade | 100 mm, food-safe cutting material | 1 |
+| 6 | Blade Holder | 3D-printed PETG | 1 |
+| 7 | Servo Pushing Stick | 3D-printed PETG | 1 |
+| 8 | Fruit Feeding Hopper | Food-contact-safe material | 1 |
+| 9 | Fruit Collection Container | Approx. 75 × 50 × 45 mm | 1 |
+| 10 | Guide Rails | Plastic/3D-printed | 2 |
+| 11 | Shafts and Bearings | Compatible with conveyor rollers | 1 Set |
+| 12 | Nuts, Bolts and Washers | M3/M4 assorted | 1 Set |
+
+## 2. Electrical and Electronic Components
+
+| Sl. No. | Component | Specification | Quantity |
+|:---:|---|---|:---:|
+| 13 | Arduino Nano | ATmega328P Microcontroller | 1 |
+| 14 | L298N Motor Driver | Dual-channel DC motor driver | 1 |
+| 15 | DC Geared Motors | Suitable RPM and torque | 2 |
+| 16 | Servo Motor | SG90 Micro Servo | 1 |
+| 17 | IR Sensor | IR obstacle detection module | 1 |
+| 18 | Ultrasonic Sensor | HC-SR04 | 1 |
+| 19 | DC-DC Buck Converter | Adjustable, regulated 5V output | 1 |
+| 20 | Battery Holder | 6-cell AA battery holder | 1 |
+| 21 | AA Batteries | Compatible with battery holder | 6 |
+| 22 | Breadboard | Standard breadboard | 1 |
+| 23 | Jumper Wires | Male-to-male / male-to-female | 1 Set |
+| 24 | Power Switch | ON/OFF switch | 1 |
+| 25 | Connecting Wires | Insulated copper wires | As Required |
+
+## 3. Estimated Project Cost
+
+| Category | Estimated Cost (INR) |
+|---|---:|
+| Mechanical Components and 3D Printing | ₹900–₹1,800 |
+| Motors and Servo | ₹400–₹900 |
+| Arduino, Motor Driver and Sensors | ₹450–₹850 |
+| Power Supply and Wiring | ₹300–₹650 |
+| Fasteners and Miscellaneous | ₹150–₹350 |
+| **Total Estimated Cost** | **₹2,200–₹4,550** |
+
+*Note: Costs are approximate planning estimates and may vary depending on component specifications, suppliers, and material availability.*
+
+## 4. Functions of Major Components
+
+| Component | Function |
+|---|---|
+| Conveyor Belt | Transports fruits to the cutting area |
+| IR Sensor | Detects fruit at the cutting position |
+| Arduino Nano | Controls the machine's operating sequence |
+| L298N Motor Driver | Controls the two DC motors |
+| DC Motor 1 | Drives the conveyor belt |
+| DC Motor 2 | Drives the slider-crank mechanism |
+| Slider-Crank Mechanism | Converts rotary motion into reciprocating motion |
+| Cutting Blade | Cuts the fruit into pieces |
+| SG90 Servo Motor | Operates the fruit-pushing stick |
+| Ultrasonic Sensor | Provides additional distance/object detection |
+| Collection Container | Collects the cut fruit |
+
+## 5. Design Considerations
+
+- The machine should be compact, lightweight, and easy to operate.
+- Structural components should be suitable for 3D printing.
+- Food-contact surfaces must use appropriate food-safe materials.
+- The cutting mechanism must be enclosed to prevent accidental contact.
+- The motor torque and servo capacity must be verified before fabrication.
+- A home-position sensor or equivalent feedback should be provided for the cutting mechanism.
+- The power supply must be capable of handling motor starting currents.
+- Material selection must comply with the project's restriction on steel.
+
+## 6. Conclusion
+
+The proposed Bill of Materials includes the essential components required for the development of an Automatic Fruit Cutting and Dispensing Machine. The system combines a conveyor mechanism, automated cutting arrangement, sensors, and a microcontroller-based control system to reduce manual effort and improve cutting consistency.
+
+The final component specifications and costs will be confirmed during prototype development and testing.
 
 
-## 7.9 Conclusion  
+## 7.10 Conclusion  
 The proposed machine combines a hopper, conveyor, sensor, controller, and motor-driven cutter to automate produce feeding and cutting. The example design uses a 12 V motor supply and a regulated 5 V rail for the control electronics. Final motor, driver, and supply choices should be based on measured conveyor resistance, actual cutting force, and current draw with the selected produce.
 
 
