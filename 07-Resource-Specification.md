@@ -184,13 +184,6 @@ The following Bill of Materials lists the mechanical, electrical, and electronic
 - The power supply must be capable of handling motor starting currents.
 - Material selection must comply with the project's restriction on steel.
 
-## 6. Conclusion
-
-The proposed Bill of Materials includes the essential components required for the development of an Automatic Fruit Cutting and Dispensing Machine. The system combines a conveyor mechanism, automated cutting arrangement, sensors, and a microcontroller-based control system to reduce manual effort and improve cutting consistency.
-
-The final component specifications and costs will be confirmed during prototype development and testing.
-
-
 ## 7.10 Conclusion  
 The proposed machine combines a hopper, conveyor, sensor, controller, and motor-driven cutter to automate produce feeding and cutting. The example design uses a 12 V motor supply and a regulated 5 V rail for the control electronics. Final motor, driver, and supply choices should be based on measured conveyor resistance, actual cutting force, and current draw with the selected produce.
 
