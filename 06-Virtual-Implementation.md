@@ -9,6 +9,11 @@ Manual fruit cutting in commercial kitchens, juice bars, and food-processing uni
 
 ## 6.2 2D sketches 
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3a525aa8-4c6b-4d9f-97d2-c18f81a69970" />
+
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/eaaeac37-1b86-42b9-9ca9-4a50f74454da" />
 
 
 
@@ -25,15 +30,49 @@ Manual fruit cutting in commercial kitchens, juice bars, and food-processing uni
 
 
 ## 6.3 3D Implementation
+part 1:
+
+Conveyer belt and rollers
+<img width="911" height="587" alt="image" src="https://github.com/user-attachments/assets/2b74b1ac-23ba-4eb4-88ec-71a3aaeaa3ad" />
+
+
+part 2:
+
+Slider crank mechanism
+<img width="1160" height="657" alt="image" src="https://github.com/user-attachments/assets/b979e0d9-d0c2-4f8e-9009-ed25f9ada24e" />
+
+part 3:
+
+Dc geared motor 
+<img width="865" height="562" alt="image" src="https://github.com/user-attachments/assets/7457a0d8-06f0-4d64-8c1c-a82d55a76616" />
+
+
+part 4:
+
+Cutting blade
+<img width="1133" height="615" alt="image" src="https://github.com/user-attachments/assets/30f5c046-d418-4fec-b1e2-e90cb3679ac6" />
+
+
+part 5:
+
+Servomotor and pushing stick 
+<img width="746" height="587" alt="image" src="https://github.com/user-attachments/assets/0134e3fa-ee6a-4180-88b7-325cae8c34bf" />
+
+
+part 6:
+
+Base frame 
+<img width="1145" height="610" alt="image" src="https://github.com/user-attachments/assets/5b9cd82b-3ea6-4e68-a472-f1ed737eaea6" />
+
+
+part 7: 
+
+Container 
+<img width="722" height="640" alt="image" src="https://github.com/user-attachments/assets/d42254ef-3ce6-4cee-809c-2066f274a192" />
+
+
 view 1:
-view 2:
-
-
-
-
-
-
-
+<img width="1006" height="637" alt="image" src="https://github.com/user-attachments/assets/b2165543-6b6a-4242-8cab-a4b70a3c70c0" />
 
 
 
