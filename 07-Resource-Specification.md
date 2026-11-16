@@ -77,7 +77,11 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 ##3 7.6 Adapter Selection 
+For a stationary prototype, use a regulated 12 V DC adapter rated for 10 A or more, subject to confirming the actual motor current requirements. Connect the controller, sensor, and servo through the 5 V buck converter.
 
+For a portable version, a possible starting point is a 12.8 V, 10 Ah LiFePO₄ battery with a battery management system (BMS). Its nominal energy is about 128 Wh. At a 64 W average load, the ideal runtime is about two hours; practical runtime will be shorter because of conversion losses, motor load changes, and battery reserve.
+
+Before using a battery, confirm that its voltage range is safe for the motors, drivers, and converter. Select a BMS, fuse, wiring, and connectors rated for the measured current, including startup current.
 
 
 
@@ -88,15 +92,23 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 
+<img width="971" height="445" alt="Screenshot 2026-11-16 112546" src="https://github.com/user-attachments/assets/093abc19-4540-41fe-a908-8fb3c2149b18" />
 
 ## 7.8 Safety and design notes 
-
+*Guard the blade, crank, belt rollers, and other pinch points.
+*Fit an accessible emergency-stop switch that removes power from the moving mechanisms.
+*Use a fuse and wire rated for the expected motor current.
+*Keep the motor power wiring secure and protect it from sharp edges, moisture, and food debris.
+*Keep the servo and controller supply within their rated voltage and current.
+*Make food-contact parts removable or accessible for cleaning.
+*Test the cutter with representative produce while keeping hands clear of the blade. Stop the machine before clearing a jam.
+*Verify the blade, cutter force, motor temperature, and current before regular operation.
 
 
 
 
 ## 7.9 Conclusion  
-
+The proposed machine combines a hopper, conveyor, sensor, controller, and motor-driven cutter to automate produce feeding and cutting. The example design uses a 12 V motor supply and a regulated 5 V rail for the control electronics. Final motor, driver, and supply choices should be based on measured conveyor resistance, actual cutting force, and current draw with the selected produce.
 
 
 
