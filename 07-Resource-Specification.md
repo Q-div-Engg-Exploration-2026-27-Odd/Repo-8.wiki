@@ -70,7 +70,7 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 • Reason for Selection: Provides high axial force and precise stroke control so the blade slices cleanly through firm fruits and stops at exact upper and lower limits.
 
-### 7.5 Power Requirements
+## 7.5 Power Requirements
 
 <img width="962" height="645" alt="Screenshot 2026-11-16 094144" src="https://github.com/user-attachments/assets/12302a27-bc05-4167-8c9b-0cfe2b26ba3d" />
 
@@ -109,7 +109,7 @@ Before using a battery, confirm that its voltage range is safe for the motors, d
 
 The following Bill of Materials lists the mechanical, electrical, and electronic components required to develop the proposed Automatic Fruit Cutting and Dispensing Machine.
 
-## 1. Mechanical Components
+### 1. Mechanical Components
 
 | Sl. No. | Component | Specification / Material | Quantity |
 |:---:|---|---|:---:|
@@ -126,7 +126,7 @@ The following Bill of Materials lists the mechanical, electrical, and electronic
 | 11 | Shafts and Bearings | Compatible with conveyor rollers | 1 Set |
 | 12 | Nuts, Bolts and Washers | M3/M4 assorted | 1 Set |
 
-## 2. Electrical and Electronic Components
+### 2. Electrical and Electronic Components
 
 | Sl. No. | Component | Specification | Quantity |
 |:---:|---|---|:---:|
@@ -144,7 +144,7 @@ The following Bill of Materials lists the mechanical, electrical, and electronic
 | 24 | Power Switch | ON/OFF switch | 1 |
 | 25 | Connecting Wires | Insulated copper wires | As Required |
 
-## 3. Estimated Project Cost
+### 3. Estimated Project Cost
 
 | Category | Estimated Cost (INR) |
 |---|---:|
@@ -157,7 +157,7 @@ The following Bill of Materials lists the mechanical, electrical, and electronic
 
 *Note: Costs are approximate planning estimates and may vary depending on component specifications, suppliers, and material availability.*
 
-## 4. Functions of Major Components
+### 4. Functions of Major Components
 
 | Component | Function |
 |---|---|
