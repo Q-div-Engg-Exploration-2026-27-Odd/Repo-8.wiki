@@ -76,7 +76,7 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 
-##3 7.6 Adapter Selection 
+### 7.6 Adapter Selection 
 For a stationary prototype, use a regulated 12 V DC adapter rated for 10 A or more, subject to confirming the actual motor current requirements. Connect the controller, sensor, and servo through the 5 V buck converter.
 
 For a portable version, a possible starting point is a 12.8 V, 10 Ah LiFePO₄ battery with a battery management system (BMS). Its nominal energy is about 128 Wh. At a 64 W average load, the ideal runtime is about two hours; practical runtime will be shorter because of conversion losses, motor load changes, and battery reserve.
