@@ -75,6 +75,15 @@ view 1:
 <img width="1006" height="637" alt="image" src="https://github.com/user-attachments/assets/b2165543-6b6a-4242-8cab-a4b70a3c70c0" />
 
 
+view 2:
+<img width="1418" height="701" alt="image" src="https://github.com/user-attachments/assets/ee734fe8-74c0-4d17-885e-34f37d5392a8" />
+
+
+view 3:
+<img width="1416" height="620" alt="image" src="https://github.com/user-attachments/assets/7fe6008a-894f-4189-a633-53b745352180" />
+
+
+
 
 
 ## 6.4 Circuit Diagram
