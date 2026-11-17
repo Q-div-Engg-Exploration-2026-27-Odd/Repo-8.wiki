@@ -3,7 +3,8 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 ## 7.2 Components used 
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/b5841f71-c458-4d99-b676-a1be6e24a39b" />
+<img width="871" height="540" alt="image" src="https://github.com/user-attachments/assets/cb0f8861-e967-42f8-a8ec-e4e45f917e2e" />
+
 
 
 ## 7.3 Load and Torque calculations 
