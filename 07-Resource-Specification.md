@@ -3,6 +3,14 @@ The Automated Box-Style Fruit Cutting Machine is a compact, enclosed electromech
 
 
 ## 7.2 Components used 
+Component                                    | Function
+ESP32 Microcontroller                        | Controls and coordinates the machine operations
+Conveyor Belt                                | Transports fruits towards the cutting section
+DC Motor                                     | Drives the conveyor belt
+IR Sensor                                    | Detects fruits at the cutting position
+Cutting Blade                                | Performs the fruit-cutting operation
+Cutting Actuator                             | Provides movement to the cutting blade
+Motor Driver                                 | Controls motor operation
 
 
 
