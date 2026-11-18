@@ -87,7 +87,8 @@ view 3:
 
 
 ## 6.4 Circuit Diagram
-<img width="1452" height="1083" alt="image" src="https://github.com/user-attachments/assets/ce36f19d-d748-4498-a894-09dc51a139b4" />
+<img width="1200" height="896" alt="circuit diagram" src="https://github.com/user-attachments/assets/21d32e8e-478e-4598-a4bf-6dabf212158b" />
+
 
 
 
@@ -112,7 +113,8 @@ view 3:
 
 
 
-<img width="714" height="1280" alt="9331dd8c-b87e-4501-9196-2465e7516095" src="https://github.com/user-attachments/assets/f186a818-ef02-48c7-8942-bb2603283f94" />
+<img width="1280" height="714" alt="flow chart" src="https://github.com/user-attachments/assets/4373967e-7618-40c1-8a68-dfbaf348e8e2" />
+
 
 
 
