@@ -55,12 +55,12 @@ There is a need to develop a **low-cost, safe, and efficient automated fruit-cut
 
 
 ## Problem definition version 1.1 :-
+Preparing fruits for cooking and consumption involves several manual activities, especially cutting them into smaller pieces. This process requires time, physical effort and repeated use of knives. When a large number of fruits need to be prepared, manual cutting becomes tiring and slows down the overall food preparation process. It can also result in unevenly sized pieces and accidental hand injuries.
 
-To design and develop a compact, lightweight, portable, and fully automated fruit-cutting machine that reduces manual effort, saves time, and ensures uniform cutting of fruits. Traditional fruit-cutting methods require continuous human involvement and may result in uneven cutting, hygiene issues, and safety risks.
+The main challenge is to reduce the dependency on manual cutting while making the process easier and more efficient. A suitable machine is needed that can handle fruits, perform the cutting operation with less human effort, and collect the cut pieces in an organized manner.
 
-The proposed machine uses a conveyor belt to transport fruits, sensors to detect their position, and a motor-driven cutting mechanism to cut them automatically. After cutting, the fruit pieces are transferred into a collection container with minimal human intervention.
+The initial design concept is to develop a small automatic fruit-cutting machine that can perform the cutting process with minimum operator involvement and can be used in small-scale food preparation environments.
 
-The machine should be developed using affordable components and 3D-printed parts, making it economical and easy to manufacture. The design should focus on maintaining hygiene, ensuring user safety, providing consistent cutting results, and being simple to operate and maintain.
 
 
 ### 3.4 Identify constraints
@@ -78,14 +78,15 @@ The machine should be developed using affordable components and 3D-printed parts
 
 
 ## Problem definition version 1.2 :-
+The existing manual fruit-cutting process has limitations in terms of speed, consistency and human effort. Cutting fruits individually takes considerable time, particularly when preparing multiple fruits. Maintaining the same cutting size manually is difficult, and continuous handling of sharp knives increases the possibility of injuries.
 
-To design and develop a compact, lightweight, portable, and automated fruit-cutting machine that reduces manual effort, saves time, and ensures uniform and hygienic cutting of fruits. Traditional fruit-cutting methods require continuous human involvement, which may lead to inconsistent cutting, reduced efficiency, and safety concerns.
+To overcome these limitations, an automated system is required that can move fruits to a fixed cutting position, hold them properly and perform the cutting operation in a controlled manner.
 
-The proposed machine uses a conveyor belt to transport fruits, sensors to detect their position, and a motor-driven cutting mechanism to perform the cutting operation automatically. After cutting, the fruit pieces are transferred into a collection container with minimal human intervention.
+The proposed machine should be capable of handling selected fruits such as apples and bananas. It should provide a target cutting capacity of at least 2 fruits per minute while maintaining a compact and portable structure.
 
-The prototype should weigh less than 5 kg, have approximate dimensions of 45 cm × 30 cm × 40 cm, and aim to cut at least 2 fruits per minute. It should be designed to handle selected fruits such as apples and bananas using affordable, mainly 3D-printed components.
+The design must also satisfy practical engineering requirements, including a maximum weight of 5 kg, approximate dimensions of 45 × 30 × 40 cm, low-voltage operation, affordable construction and easy cleaning. Proper protection must be provided around the cutting blade to reduce the risk of accidental injuries.
 
-The machine should operate on a low-voltage power supply and include a protective enclosure around the cutting mechanism. Food-contact components should be made from suitable food-safe materials to maintain hygiene. The overall design should focus on safety, ease of operation, portability, cutting consistency, and low manufacturing cost, making it suitable for a small-scale engineering prototype.
+The challenge is to achieve these requirements in a simple and economical machine suitable for small-scale applications.
 
 ### 3.5 Establish Functions
 
@@ -103,12 +104,10 @@ The machine should operate on a low-voltage power supply and include a protectiv
 
 ### Problem definition :-
 
-To design and develop a compact, lightweight, portable, and automated fruit-cutting machine that reduces manual effort, saves time, and ensures uniform and hygienic cutting of fruits. Traditional fruit-cutting methods require continuous human involvement, which may result in inconsistent cutting, reduced efficiency, and safety concerns.
+Cutting fruits and vegetables is an important part of daily food preparation, but performing this task manually requires considerable time, physical effort and continuous human attention. Traditional cutting methods often result in uneven cutting sizes, operator fatigue, reduced productivity and possible injuries due to the repeated handling of sharp knives. These problems become more challenging when a large quantity of fruits and vegetables needs to be prepared within a limited time. Therefore, there is a need for an automatic cutting machine that can simplify the process, reduce manual work and provide consistent cutting results.
 
-The proposed machine uses a motor-driven conveyor belt to transport fruits from the input section to the cutting area. An IR sensor detects the presence and position of the fruit and sends a signal to the Arduino microcontroller, which automatically stops the conveyor belt. A suitable fruit-holding mechanism keeps the fruit stable while a motor-driven cutting blade moves downward to perform the cutting operation.
+The main aim of this project is to design and develop an Automatic Fruit and Vegetable Cutter Machine using mechanical and electronic components. The proposed machine uses an ESP32 microcontroller as the main control unit to coordinate the overall operation. An IR sensor is used to detect the presence of fruits and send signals to the controller. A motor-driven conveyor belt is provided to transport the fruits towards the cutting area. When the fruit reaches the required position, the conveyor stops and a fruit-holding mechanism keeps it stable during the cutting operation. A motor-operated cutting blade performs the cutting process, while a collection tray receives the cut pieces after cutting.
 
-After cutting, the blade automatically returns to its original position, and the conveyor belt restarts to transfer the cut fruit pieces into a collection container. The Arduino coordinates the sensors, motors, and cutting mechanism to enable repeated automatic operation with minimal human intervention.
+The integration of these components is intended to reduce the need for continuous manual handling and make the cutting process more systematic and efficient. The ESP32 controls the sequence of operations based on the signals received from the IR sensor, helping coordinate fruit movement and the cutting mechanism. The conveyor system, holding arrangement and cutting mechanism work together to carry out the operation with minimum human intervention.
 
-The prototype should weigh less than 5 kg, have approximate dimensions of 45 cm × 30 cm × 40 cm, and aim to cut at least 2 fruits per minute. It should be capable of handling selected fruits such as apples and bananas and should be manufactured mainly using affordable, 3D-printed components.
-
-The machine should operate using a low-voltage power supply and include a protective enclosure around the cutting mechanism to ensure user safety. Food-contact components should be made from suitable food-safe materials and designed for easy cleaning. The overall system should be economical, easy to operate and maintain, and capable of demonstrating efficient and consistent fruit cutting through basic automation.
+Another important consideration in this project is to make the machine easy to operate, safe to use, convenient to clean and suitable for handling selected fruits and vegetables. Proper attention must be given to the stability of the machine, protection around the cutting blade and hygienic handling of food materials. Overall, this project aims to develop a practical and economical automatic cutting machine that reduces preparation time, minimizes physical effort, improves cutting consistency and demonstrates the application of mechanical systems, electronics and automation in everyday food preparation.
