@@ -72,15 +72,21 @@ Container
 
 
 view 1:
-<img width="1006" height="637" alt="image" src="https://github.com/user-attachments/assets/b2165543-6b6a-4242-8cab-a4b70a3c70c0" />
+<img width="928" height="657" alt="image" src="https://github.com/user-attachments/assets/4dd052a5-f576-47aa-9c7e-34392a5ff882" />
+
 
 
 view 2:
-<img width="1418" height="701" alt="image" src="https://github.com/user-attachments/assets/ee734fe8-74c0-4d17-885e-34f37d5392a8" />
+<img width="956" height="672" alt="image" src="https://github.com/user-attachments/assets/df91d6cc-c485-40f3-81c8-303ea9462656" />
+
+
+
 
 
 view 3:
-<img width="1416" height="620" alt="image" src="https://github.com/user-attachments/assets/7fe6008a-894f-4189-a633-53b745352180" />
+<img width="917" height="685" alt="image" src="https://github.com/user-attachments/assets/8f8aba34-4744-4c77-8556-68f9f1c0ac24" />
+
+
 
 
 
