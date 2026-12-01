@@ -55,11 +55,13 @@ There is a need to develop a **low-cost, safe, and efficient automated fruit-cut
 
 
 ## Problem definition version 1.1 :-
-Preparing fruits for cooking and consumption involves several manual activities, especially cutting them into smaller pieces. This process requires time, physical effort and repeated use of knives. When a large number of fruits need to be prepared, manual cutting becomes tiring and slows down the overall food preparation process. It can also result in unevenly sized pieces and accidental hand injuries.
+Preparing fruits and vegetables for cooking and consumption involves several manual activities, particularly cutting them into smaller pieces. This process requires considerable time, physical effort and repeated handling of sharp cutting tools. When a large quantity of fruits and vegetables needs to be prepared, manual cutting becomes tiring and reduces the overall efficiency of food preparation. It can also lead to unevenly sized pieces, operator fatigue and accidental hand injuries.
 
-The main challenge is to reduce the dependency on manual cutting while making the process easier and more efficient. A suitable machine is needed that can handle fruits, perform the cutting operation with less human effort, and collect the cut pieces in an organized manner.
+Another major difficulty in manual cutting is maintaining consistency in the size and shape of the cut pieces. Different fruits and vegetables have different shapes, sizes and levels of firmness, making the cutting process more challenging. Performing the same operation repeatedly can also become inconvenient and time-consuming for the operator.
 
-The initial design concept is to develop a small automatic fruit-cutting machine that can perform the cutting process with minimum operator involvement and can be used in small-scale food preparation environments.
+The main challenge is to reduce dependence on manual cutting methods and make the process easier, faster and safer. There is a need for a suitable machine that can handle fruits and vegetables, position them properly for cutting, perform the cutting operation with minimum human effort and collect the cut pieces in an organized manner.
+
+The initial design concept is to develop an automatic fruit and vegetable cutting machine that simplifies the cutting process, reduces repetitive manual work and improves overall cutting efficiency. The machine is intended to provide a convenient solution for small-scale food preparation environments while reducing operator involvement and making the process more reliable.
 
 
 
