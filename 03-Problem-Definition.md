@@ -78,15 +78,15 @@ The initial design concept is to develop a small automatic fruit-cutting machine
 
 
 ## Problem definition version 1.2 :-
-The existing manual fruit-cutting process has limitations in terms of speed, consistency and human effort. Cutting fruits individually takes considerable time, particularly when preparing multiple fruits. Maintaining the same cutting size manually is difficult, and continuous handling of sharp knives increases the possibility of injuries.
+The existing manual fruit-cutting process has several limitations in terms of speed, cutting consistency and human effort. Cutting fruits individually requires considerable time, especially when preparing large quantities. Maintaining uniform cutting sizes through manual methods is difficult, and repeated handling of sharp knives increases the possibility of accidental injuries. These challenges reduce overall efficiency and make the cutting process tiring for the operator.
 
-To overcome these limitations, an automated system is required that can move fruits to a fixed cutting position, hold them properly and perform the cutting operation in a controlled manner.
+To overcome these limitations, an automatic fruit-cutting system is required that can transport fruits to a specific cutting position, hold them securely and perform the cutting operation in a controlled manner with minimum human intervention. The system should also ensure smooth movement of fruits and convenient collection of the cut pieces.
 
-The proposed machine should be capable of handling selected fruits such as apples and bananas. It should provide a target cutting capacity of at least 2 fruits per minute while maintaining a compact and portable structure.
+The proposed machine should be capable of handling selected fruits such as apples and bananas while achieving a target cutting capacity of at least 2 fruits per minute. It should provide consistent cutting performance and operate reliably during repeated cutting operations.
 
-The design must also satisfy practical engineering requirements, including a maximum weight of 5 kg, approximate dimensions of 45 × 30 × 40 cm, low-voltage operation, affordable construction and easy cleaning. Proper protection must be provided around the cutting blade to reduce the risk of accidental injuries.
+The machine should incorporate suitable safety arrangements to protect the operator from the cutting blade. It should also be easy to operate, clean and maintain, while ensuring proper handling of fruits throughout the cutting process.
 
-The challenge is to achieve these requirements in a simple and economical machine suitable for small-scale applications.
+The main challenge is to develop a simple, reliable and economical automatic fruit-cutting machine that reduces manual effort, saves preparation time, improves cutting consistency and is suitable for small-scale food preparation applications.
 
 ### 3.5 Establish Functions
 
