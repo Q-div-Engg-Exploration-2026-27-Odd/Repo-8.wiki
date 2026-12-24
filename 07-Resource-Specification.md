@@ -109,6 +109,14 @@ Before using a battery, confirm that its voltage range is safe for the motors, d
 
 
 ## 7.9 Bill of materials
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-24 at 3 56 15 PM" src="https://github.com/user-attachments/assets/7a87f0c6-d51f-4634-9ca9-8e5b7e75cc36" />
+<img width="869" height="1280" alt="WhatsApp Image 2026-12-24 at 3 56 47 PM" src="https://github.com/user-attachments/assets/fda22f93-c747-480b-9fd5-7f0d02e6fb9d" />
+
+
+
+
+
+
 
 The following Bill of Materials lists the mechanical, electrical, and electronic components required to develop the proposed Automatic Fruit Cutting and Dispensing Machine.
 
