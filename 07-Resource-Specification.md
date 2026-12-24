@@ -159,12 +159,12 @@ The following Bill of Materials lists the mechanical, electrical, and electronic
 
 | Category | Estimated Cost (INR) |
 |---|---:|
-| Mechanical Components and 3D Printing | ₹900–₹1,800 |
-| Motors and Servo | ₹400–₹900 |
-| Arduino, Motor Driver and Sensors | ₹450–₹850 |
-| Power Supply and Wiring | ₹300–₹650 |
-| Fasteners and Miscellaneous | ₹150–₹350 |
-| **Total Estimated Cost** | **₹2,200–₹4,550** |
+| Mechanical Components and 3D Printing | ₹500-800|
+| Motors and Servo | ₹400–₹600 |
+| Arduino, Motor Driver and Sensors | ₹450–₹650 |
+| Power Supply and Wiring | ₹200–₹300|
+| Fasteners and Miscellaneous | ₹150–₹250|
+| **Total Estimated Cost** | **₹1,200–₹3,550** |
 
 *Note: Costs are approximate planning estimates and may vary depending on component specifications, suppliers, and material availability.*
 
