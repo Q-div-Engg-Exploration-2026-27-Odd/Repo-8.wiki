@@ -72,19 +72,22 @@ Container
 
 
 view 1:
-<img width="928" height="657" alt="image" src="https://github.com/user-attachments/assets/4dd052a5-f576-47aa-9c7e-34392a5ff882" />
+<img width="1006" height="672" alt="WhatsApp Image 2026-12-25 at 10 46 19 PM" src="https://github.com/user-attachments/assets/2b8f4c0f-29f3-4a20-9b1b-771c20ea1134" />
+
 
 
 
 view 2:
-<img width="956" height="672" alt="image" src="https://github.com/user-attachments/assets/df91d6cc-c485-40f3-81c8-303ea9462656" />
+<img width="978" height="671" alt="WhatsApp Image 2026-12-25 at 10 47 23 PM" src="https://github.com/user-attachments/assets/378bb037-53c8-4eb3-9b01-d3452454e3bf" />
+
 
 
 
 
 
 view 3:
-<img width="917" height="685" alt="image" src="https://github.com/user-attachments/assets/8f8aba34-4744-4c77-8556-68f9f1c0ac24" />
+<img width="746" height="497" alt="WhatsApp Image 2026-12-25 at 10 48 13 PM" src="https://github.com/user-attachments/assets/e5950ec5-f5bc-44c9-a771-c69b7f40327e" />
+
 
 
 
@@ -112,13 +115,6 @@ view 3:
 
 
 ## 6.5 Flow chart 
-
-
-
-
-
-
-
 <img width="1280" height="714" alt="flow chart" src="https://github.com/user-attachments/assets/4373967e-7618-40c1-8a68-dfbaf348e8e2" />
 
 
