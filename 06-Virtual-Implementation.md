@@ -96,7 +96,8 @@ view 3:
 
 
 ## 6.4 Circuit Diagram
-<img width="1200" height="896" alt="circuit diagram" src="https://github.com/user-attachments/assets/21d32e8e-478e-4598-a4bf-6dabf212158b" />
+<img width="1600" height="960" alt="WhatsApp Image 2026-12-25 at 11 21 05 PM" src="https://github.com/user-attachments/assets/6287ca59-18ee-482c-85de-b063e52da7ed" />
+
 
 
 
